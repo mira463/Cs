@@ -1,0 +1,222 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #fff;
+    background-image: url('image 1 (1).png');
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo-container .logo {
+    height: 40px;
+}
+
+.nav {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: bold;
+}
+
+.language-select select {
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: none;
+}
+
+.main-content {
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.top-section {
+    position: relative;
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.top-section-title {
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    color: rgba(0, 0, 0, 1);
+    text-shadow: 0px 4px 1px rgba(0, 71, 255, 1);
+    background-color: #333;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    display: inline-block;
+    background: rgba(255, 198, 17, 1);
+    border: 11px solid rgba(90, 85, 85, 1)
+}
+
+.players-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: -3rem;
+    position: relative;
+    z-index: 10;
+}
+
+.player-card {
+    background-color: #333;
+    border: 2px solid #555;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s;
+    box-shadow: 8px 4px 7px 0px rgb(255, 255, 255);
+}
+
+.player-card:hover {
+    transform: translateY(-10px);
+}
+
+.player-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.player-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 0;
+    padding: 1rem;
+    background: linear-gradient(to right, #ffc107, #ff9800);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.info-section {
+    background-color: rgba(0, 0, 0, 0.8);
+    width: 100%;
+
+    padding: 2rem;
+    margin-top: 4rem;
+    align-items: center;
+}
+
+.info-text {
+    flex: 1;
+}
+
+.info-title {
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #ffc107;
+}
+
+.read-more-btn {
+    width: 278px;
+    height: 61px;
+    background: rgba(255, 194, 0, 1);
+    box-shadow: 0px 4px 5px 0px rgb(255, 255, 255);
+}
+
+.read-more-btn:hover {
+    background: rgba(83, 83, 83, 1);
+    color: white;
+}
+
+.info-image-container {
+    flex: 1;
+    text-align: right;
+}
+
+.info-image {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 5px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #000;
+    margin-top: 2rem;
+}
+
+.footer-logo img {
+    height: 30px;
+}
+
+.social-links .social-icon img {
+    height: 25px;
+    margin-left: 1rem;
+}
+
+.second {
+    text-align: left;
+    flex-wrap: wrap;
+}
+
+.text-botov {
+    width: 663px;
+    height: 140px;
+}
+
+.fotka-botov {
+    max-width: 572px;
+    height: 304px;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 27px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.fotka-botovV1 {
+    width: 663px;
+    height: 140px;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 27px;
+}
+
+.item1 {
+    color: #fff;
+    text-decoration: none;
+    background-color: rgba(0, 159, 245, 0.71);
+    width: 243px;
+    height: 50px;
+    border-radius: 10px;
+    padding: 14px 20px 14px 12px;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    padding: 14px 20px 14px 19px;
+}
+
+.nav-item {
+    color: #fff;
+    text-decoration: none;
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    text-shadow: 0px 5px 8px rgb(0, 0, 0);
+}
